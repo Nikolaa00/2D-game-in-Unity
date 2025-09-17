@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VRPC\\Desktop\\Igra\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\player\\playerrespawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\player\\playerrespawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\ui\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\ui\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|c:\\users\\vrpc\\desktop\\igra\\assets\\scrips\\health\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\health\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\enemy\\ranegedenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\enemy\\ranegedenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\traps\\enemyprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\traps\\enemyprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\EnemyFireballHolder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\EnemyFireballHolder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\traps\\firetrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\traps\\firetrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\core\\soundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\core\\soundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\player\\playerattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\player\\playerattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\player\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\player\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\traps\\spikehead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\traps\\spikehead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\health\\healthcollectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\health\\healthcollectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\player\\projectaile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\player\\projectaile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\loadingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\loadingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\enemy\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\enemy\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|C:\\Users\\VRPC\\Desktop\\Igra\\assets\\scrips\\enemy\\meleenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8206385-C269-3103-B0F2-327332904753}|Assembly-CSharp.csproj|solutionrelative:assets\\scrips\\enemy\\meleenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UiManager.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\UI\\UiManager.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\UI\\UiManager.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\UI\\UiManager.cs",
+              "RelativeToolTip": "Assets\\scrips\\UI\\UiManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T12:06:14.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerRespawn.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\player\\PlayerRespawn.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\player\\PlayerRespawn.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\player\\PlayerRespawn.cs",
+              "RelativeToolTip": "Assets\\scrips\\player\\PlayerRespawn.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:41:13.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HealthCollectible.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\health\\HealthCollectible.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\health\\HealthCollectible.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\health\\HealthCollectible.cs",
+              "RelativeToolTip": "Assets\\scrips\\health\\HealthCollectible.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T11:35:58.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "spikeHead.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\traps\\spikeHead.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\traps\\spikeHead.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\traps\\spikeHead.cs",
+              "RelativeToolTip": "Assets\\scrips\\traps\\spikeHead.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T11:33:30.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Playermovement.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\player\\Playermovement.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\player\\Playermovement.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\player\\Playermovement.cs",
+              "RelativeToolTip": "Assets\\scrips\\player\\Playermovement.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAA6wIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T11:00:19.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "playerAttack.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\player\\playerAttack.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\player\\playerAttack.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\player\\playerAttack.cs",
+              "RelativeToolTip": "Assets\\scrips\\player\\playerAttack.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T10:49:29.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "soundManager.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\core\\soundManager.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\core\\soundManager.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\core\\soundManager.cs",
+              "RelativeToolTip": "Assets\\scrips\\core\\soundManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T10:42:40.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "fireTrap.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\traps\\fireTrap.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\traps\\fireTrap.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\traps\\fireTrap.cs",
+              "RelativeToolTip": "Assets\\scrips\\traps\\fireTrap.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T10:17:01.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnemyFireballHolder.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\EnemyFireballHolder.cs",
+              "RelativeDocumentMoniker": "Assets\\EnemyFireballHolder.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\EnemyFireballHolder.cs",
+              "RelativeToolTip": "Assets\\EnemyFireballHolder.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T09:37:48.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnemyProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\traps\\EnemyProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\traps\\EnemyProjectile.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\traps\\EnemyProjectile.cs",
+              "RelativeToolTip": "Assets\\scrips\\traps\\EnemyProjectile.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T09:33:26.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RanegedEnemy.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\Enemy\\RanegedEnemy.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\Enemy\\RanegedEnemy.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\Enemy\\RanegedEnemy.cs",
+              "RelativeToolTip": "Assets\\scrips\\Enemy\\RanegedEnemy.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:11:14.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "health.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\health\\health.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\health\\health.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\health\\health.cs",
+              "RelativeToolTip": "Assets\\scrips\\health\\health.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAIwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:58:09.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "loadingManager.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\loadingManager.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\loadingManager.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\loadingManager.cs",
+              "RelativeToolTip": "Assets\\scrips\\loadingManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T12:11:19.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "projectaile.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\player\\projectaile.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\player\\projectaile.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\player\\projectaile.cs",
+              "RelativeToolTip": "Assets\\scrips\\player\\projectaile.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:55:37.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EnemyPatrol.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\Enemy\\EnemyPatrol.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\Enemy\\EnemyPatrol.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\Enemy\\EnemyPatrol.cs",
+              "RelativeToolTip": "Assets\\scrips\\Enemy\\EnemyPatrol.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T10:53:06.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "meleEnemy.cs",
+              "DocumentMoniker": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\Enemy\\meleEnemy.cs",
+              "RelativeDocumentMoniker": "Assets\\scrips\\Enemy\\meleEnemy.cs",
+              "ToolTip": "C:\\Users\\VRPC\\Desktop\\Igra\\Assets\\scrips\\Enemy\\meleEnemy.cs",
+              "RelativeToolTip": "Assets\\scrips\\Enemy\\meleEnemy.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwEMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T10:12:49.681Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Treat text files properly
+*.cs text eol=lf
+*.shader text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.wav binary
+*.prefab binary
+*.unity binary
+*.mat binary
+*.fbx binary
